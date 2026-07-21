@@ -1,0 +1,18 @@
+:root {
+    --bg: #eef2f8;
+    --surface: #fff;
+    --surface-soft: #f7f9fc;
+    --border: #dce3ee;
+    --text: #182238;
+    --muted: #66738c;
+    --primary: #3659d9;
+    --primary-dark: #2947ba;
+    --primary-soft: #e9eeff;
+    --success: #16a36a;
+    --danger: #d63d53;
+    --sidebar: #10182f;
+    --sidebar-text: #dce3f5;
+    --sidebar-muted: #aeb9d5;
+    --shadow: 0 18px 50px rgba(24,34,56,.09);
+    --sidebar-width: 390px;
+}

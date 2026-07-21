@@ -1,0 +1,64 @@
+{
+  "documents": [
+    {
+      "id": "adaptive_questioning",
+      "always_load": false
+    },
+    {
+      "id": "backend_api_interview",
+      "always_load": false
+    },
+    {
+      "id": "behavioral_interview",
+      "always_load": false
+    },
+    {
+      "id": "candidate_answer_evaluation",
+      "always_load": false
+    },
+    {
+      "id": "code_complexity_analysis",
+      "always_load": false
+    },
+    {
+      "id": "code_review",
+      "always_load": false
+    },
+    {
+      "id": "cv_analysis",
+      "always_load": false
+    },
+    {
+      "id": "database_interview",
+      "always_load": false
+    },
+    {
+      "id": "debugging_incidents",
+      "always_load": false
+    },
+    {
+      "id": "file_analysis",
+      "always_load": false
+    },
+    {
+      "id": "interview_flow",
+      "always_load": false
+    },
+    {
+      "id": "project_explanation",
+      "always_load": false
+    },
+    {
+      "id": "python_interview",
+      "always_load": false
+    },
+    {
+      "id": "study_plan_generation",
+      "always_load": false
+    },
+    {
+      "id": "system_design_interview",
+      "always_load": false
+    }
+  ]
+}

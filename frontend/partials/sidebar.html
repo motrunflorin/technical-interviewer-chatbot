@@ -1,0 +1,67 @@
+<div class="brand-row">
+    <div class="brand-logo">SA</div>
+    <h1>Sir Askalott</h1>
+</div>
+
+<button id="newSessionButton" class="primary-button" type="button">
+    ＋ New Session
+</button>
+
+<div class="session-card">
+    <span>Current session</span>
+    <strong id="sessionLabel">Creating...</strong>
+    <small id="memoryLabel">Cross-session memory: loading</small>
+</div>
+
+<section class="sidebar-section">
+    <h2>Sessions</h2>
+    <label class="session-switcher" for="sessionSelect">
+        <span>Switch session</span>
+        <select id="sessionSelect"></select>
+    </label>
+    <div id="sessionList" class="session-list"></div>
+</section>
+
+<section class="sidebar-section">
+    <h2>Live dashboard</h2>
+    <div class="metric-grid">
+        <article><span>Turns</span><strong id="metricTurns">0</strong></article>
+        <article><span>Total tokens</span><strong id="metricTokens">0</strong></article>
+        <article><span>Input</span><strong id="metricInput">0</strong></article>
+        <article><span>Output</span><strong id="metricOutput">0</strong></article>
+        <article><span>Cost</span><strong id="metricCost">$0.000000</strong></article>
+        <article><span>Latency</span><strong id="metricLatency">0.00 s</strong></article>
+    </div>
+</section>
+
+<section class="sidebar-section compact-section">
+    <h2>Current pipeline</h2>
+    <div id="pipelineStatus" class="pipeline-status">
+        <div><span class="status-dot"></span><strong>Ready</strong></div>
+        <small>Waiting for a question.</small>
+    </div>
+    <div id="traceList" class="trace-list"></div>
+</section>
+
+<section class="sidebar-section">
+    <h2>Recent turns</h2>
+    <div id="recentTurns" class="recent-turns"></div>
+</section>
+
+<div class="sidebar-actions">
+    <button id="knowledgeButton" class="secondary-button" type="button">
+        Knowledge
+    </button>
+    <button id="exportJsonButton" class="secondary-button" type="button">
+        Session JSON
+    </button>
+    <button id="exportDocxButton" class="secondary-button" type="button">
+        Session DOCX
+    </button>
+    <button id="exportPdfButton" class="secondary-button" type="button">
+        Session PDF
+    </button>
+    <button id="deleteSessionButton" class="secondary-button danger" type="button">
+        Delete current session
+    </button>
+</div>

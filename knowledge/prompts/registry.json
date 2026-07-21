@@ -1,0 +1,24 @@
+{
+  "documents": [
+    {
+      "id": "core_identity",
+      "always_load": true
+    },
+    {
+      "id": "interview_behavior",
+      "always_load": true
+    },
+    {
+      "id": "response_style",
+      "always_load": true
+    },
+    {
+      "id": "evaluation_rubric",
+      "always_load": false
+    },
+    {
+      "id": "tool_uncertainty_policy",
+      "always_load": false
+    }
+  ]
+}

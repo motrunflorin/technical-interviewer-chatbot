@@ -1,0 +1,56 @@
+{
+  "documents": [
+    {
+      "id": "algorithms_data_structures",
+      "always_load": false
+    },
+    {
+      "id": "backend_apis",
+      "always_load": false
+    },
+    {
+      "id": "cpp",
+      "always_load": false
+    },
+    {
+      "id": "data_science_ml",
+      "always_load": false
+    },
+    {
+      "id": "databases_sql",
+      "always_load": false
+    },
+    {
+      "id": "devops_cloud",
+      "always_load": false
+    },
+    {
+      "id": "java",
+      "always_load": false
+    },
+    {
+      "id": "javascript",
+      "always_load": false
+    },
+    {
+      "id": "llm_rag",
+      "always_load": false
+    },
+    {
+      "id": "python",
+      "always_load": false
+    },
+    {
+      "id": "security",
+      "always_load": false
+    },
+    {
+      "id": "system_design",
+      "always_load": false
+    },
+    {
+      "id": "testing_quality",
+      "always_load": false
+    }
+  ]
+}

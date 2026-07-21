@@ -1,0 +1,87 @@
+.messages {
+    width:min(980px,calc(100% - 46px));
+    min-height:calc(100vh - 260px);
+    margin:0 auto;
+    padding:34px 0 170px;
+}
+.message { display:flex; gap:13px; margin-bottom:25px; }
+.message.user-message { flex-direction:row-reverse; }
+.avatar {
+    display:grid; flex:0 0 40px; width:40px; height:40px;
+    place-items:center; border-radius:13px; color:#fff;
+    background:#1e2b4d; font-size:10px; font-weight:800;
+}
+.user-message .avatar { background:var(--primary); }
+.message-content { max-width:min(760px,calc(100% - 54px)); }
+.user-message .message-content { display:flex; flex-direction:column; align-items:flex-end; }
+.message-meta { display:flex; align-items:center; gap:8px; margin-bottom:6px; font-size:12px; }
+.message-meta span { color:var(--muted); font-size:10px; }
+.message-bubble {
+    padding:15px 17px; border:1px solid var(--border);
+    border-radius:6px 18px 18px 18px; white-space:pre-wrap;
+    line-height:1.62; background:var(--surface);
+}
+.user-message .message-bubble {
+    color:#fff; border-color:transparent;
+    border-radius:18px 6px 18px 18px; background:var(--primary);
+}
+.message-attachments {
+    display:grid; gap:8px; margin-top:10px; width:min(520px,100%);
+}
+.attachment-card {
+    display:flex; align-items:center; gap:10px;
+    padding:9px; border:1px solid var(--border);
+    border-radius:12px; color:var(--text); background:#fff;
+    text-decoration:none;
+}
+.user-message .attachment-card { background:rgba(255,255,255,.94); }
+.attachment-card img {
+    width:72px; height:58px; object-fit:cover; border-radius:8px;
+}
+.attachment-card-icon {
+    display:grid; width:42px; height:42px; place-items:center;
+    border-radius:9px; background:var(--primary-soft);
+}
+.attachment-card-info { min-width:0; }
+.attachment-card-info strong, .attachment-card-info small {
+    display:block; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;
+}
+.attachment-card-info small { color:var(--muted); }
+.message-actions {
+    display:flex; gap:6px; flex-wrap:wrap; margin-top:8px;
+}
+.message-action {
+    padding:5px 8px; border:1px solid var(--border);
+    border-radius:8px; color:var(--muted); background:#fff; font-size:10px;
+}
+.composer-area {
+    position:fixed; right:0; bottom:0; left:var(--sidebar-width);
+    z-index:12; padding:15px 22px 20px;
+    border-top:1px solid var(--border); background:rgba(238,242,248,.95);
+}
+.composer, .attachment-list, .composer-footer {
+    width:min(980px,100%); margin-inline:auto;
+}
+.composer {
+    display:flex; align-items:flex-end; gap:9px; padding:9px;
+    border:1px solid var(--border); border-radius:18px;
+    background:#fff; box-shadow:var(--shadow);
+}
+#messageInput {
+    flex:1; min-height:44px; max-height:180px; resize:none;
+    padding:11px 4px; border:0; outline:none; background:transparent;
+}
+.send-button {
+    min-width:100px; min-height:44px; border-radius:12px;
+    color:#fff; background:var(--primary); font-weight:750;
+}
+.composer-footer { display:flex; justify-content:space-between; padding-top:7px; color:var(--muted); font-size:10px; }
+.attachment-list { display:flex; flex-wrap:wrap; gap:7px; padding-bottom:9px; }
+.attachment-chip {
+    display:flex; align-items:center; gap:7px; padding:7px 9px;
+    border:1px solid var(--border); border-radius:10px; background:#fff;
+}
+.thinking-dots i {
+    display:inline-block; width:6px; height:6px; margin-left:3px;
+    border-radius:50%; background:#8290ad;
+}

@@ -1,0 +1,36 @@
+<header class="topbar">
+    <div>
+        <p class="eyebrow">AI TECHNICAL INTERVIEW</p>
+        <h2 id="chatTitle">New Session</h2>
+    </div>
+</header>
+
+<section id="messages" class="messages" aria-live="polite"></section>
+
+<div class="composer-area">
+    <div id="attachmentList" class="attachment-list hidden"></div>
+
+    <form id="chatForm" class="composer">
+        <input
+            id="fileInput"
+            type="file"
+            multiple
+            hidden
+            accept=".pdf,.docx,.txt,.md,.json,.csv,.py,.js,.ts,.java,.c,.cpp,.h,.hpp,.sql,.html,.css,.yaml,.yml,.png,.jpg,.jpeg,.webp"
+        >
+        <button id="attachButton" class="icon-button" type="button">📎</button>
+        <textarea
+            id="messageInput"
+            rows="1"
+            placeholder="Ask a question or upload a file..."
+        ></textarea>
+        <button id="sendButton" class="send-button" type="submit">
+            Send ➤
+        </button>
+    </form>
+
+    <div class="composer-footer">
+        <span>Enter to send · Shift+Enter for a new line</span>
+        <span>Uploaded files stay attached to the conversation</span>
+    </div>
+</div>

@@ -1,0 +1,11 @@
+@media (max-width: 820px) {
+    .app-shell { display:block; }
+    .dashboard-sidebar { position:relative; width:100%; height:auto; }
+    .composer-area { left:0; }
+}
+@media (max-width: 620px) {
+    .messages { width:calc(100% - 24px); }
+    .composer-area { padding:10px; }
+    .composer-footer { display:none; }
+    .knowledge-columns { grid-template-columns:1fr; }
+}
